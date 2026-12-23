@@ -10,12 +10,10 @@ a passionate entrepreneur with a knack for technology
 
 <img align="right" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="120">
 
-🧠 **languages** · python · typescript · javascript · java · c++ · rust · go · swift · sql
+🧠 **languages** · python · c++ · java · rust · go · typescript · javascript · c · swift · sql
 
-🤖 **ai/ml** · langchain · scikit-learn · pytorch · chromadb · ollama · opencv · pandas · numpy · huggingface
+🤖 **ai/ml** · pytorch · tensorflow · hugging face · opencv · scikit-learn · numpy · pandas
 
-🌐 **web + infra** · fastapi · flask · next.js · react · node.js · docker · aws · vercel · postgresql · redis · firebase
-
-🎨 **frontend** · tailwind css · html/css · figma
+🌐 **web + infra** · aws · gcp · docker · kubernetes · spring boot · fastapi · react · next.js · postgresql · redis
 
 <br clear="right">
